@@ -126,8 +126,6 @@ https://github.com/Manoblia/marketplace-backend
 # 👥 Integrantes
 
 - Martín Amadeo Noblia
-- Santiago Gil Ishikawa
-- Adrián Boado
 
 ---
 
